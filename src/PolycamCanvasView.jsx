@@ -208,7 +208,7 @@ export default function PolycamCanvasView() {
 
 
   return (
-    <div style={{ width: '90vw', height: '100vh', background: '#111', position: 'relative' }}>
+    <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'cetner', width: '100%', height: '100%', background: '#111' }}>
       
       {/* UI Menu Overlay */}
       <div style={{ position: 'absolute', top: 20, left: 20, zIndex: 10, color: 'white', background: 'rgba(0,0,0,0.85)', padding: '20px', borderRadius: 12, fontFamily: 'sans-serif', width: '280px', boxShadow: '0 4px 15px rgba(0,0,0,0.5)' }}>

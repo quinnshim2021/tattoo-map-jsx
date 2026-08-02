@@ -28,12 +28,9 @@ New stickers (tattoos):
 - add option for png in menu manually
 
 Improvements:
-- fix screen sizing/positioning
-- fix menu placement after fixing above
 - automatically detect stickers
 - allow upload stickers
 
 TODO: (8/2/26):
 - upload actual obj
 - upload actual stickers (and update menu)
-- fix positioning bug
