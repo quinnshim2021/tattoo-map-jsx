@@ -43,7 +43,7 @@ function Scene({
   selectedTattooId, setSelectedTattooId,
   activeStickerUrl
 }) {
-  const obj = useLoader(OBJLoader, '/assets/Cow.obj');
+  const obj = useLoader(OBJLoader, '/assets/subject.obj');
   const meshRef = useRef();
   const { camera } = useThree();
 
