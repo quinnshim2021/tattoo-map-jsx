@@ -1,16 +1,21 @@
-# React + Vite
+# Tattoo Map
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Displays obj (initial Cow.obj under public/assets)
+Has menu of items in public/assets (png only)
+Place sticker. Can replace. Can only place one of each sticker. After placing multiple, you can select the old sticker and move it again.
 
-Currently, two official plugins are available:
+Running: ``npm run dev`` and open localhost
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+How to add new options:
+New obj:
+- upload new obj, reference new obj in code. Rotate initial positioning
 
-## React Compiler
+New stickers (tattoos):
+- upload png in assets
+- add option for png in menu manually
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Improvements:
+- fix screen sizing/positioning
+- fix menu placement after fixing above
+- automatically detect stickers
+- allow upload stickers
